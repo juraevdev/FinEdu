@@ -1,0 +1,17 @@
+---
+description: Modern product UI standards (Material 3, HIG, Laws of UX). Apply on any UI/redesign work.
+alwaysApply: true
+---
+
+# Modern UI Design (agent standard)
+
+Before designing or redesigning any screen/component:
+
+1. Read and follow the personal skill `modern-ui-design` (SKILL + principles/systems/patterns/checklist).
+2. Use project docs in `docs/design/` especially `reference-gmail-redesign.md` when the user wants that quality bar.
+3. Product/app UI → Material 3 / HIG blend; glass only on floating chrome; opaque content.
+4. Enforce: visual hierarchy, Gestalt grouping, Fitts/Hick/Jakob, ≥44px targets, WCAG AA text, full interaction states.
+5. Do not ship dense ungrouped lists as “modern”; do not default to purple glow clichés; do not glass entire screens.
+6. Handoff must note: system blend, hierarchy, primary action, key states, a11y.
+
+Landing/marketing pages also keep brand-first hero composition rules from user preferences.
